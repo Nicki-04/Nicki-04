@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**Nicki-04/Nicki-04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I’m Niki_04
 
-Here are some ideas to get you started:
+I'm a Computer Science student passionate about backend development in **Java** and learning **React** for frontend.  
+Currently exploring **Data Structures, Algorithms, SQL**, and **Regex**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Current Focus
+- Practicing DSA problems in Java  
+- Learning React to build interactive UIs  
+- Building full-stack apps with Spring Boot & MySQL  
+
+### 🌱 Goals
+- Land an internship by early 2025  
+- Share learning resources and small projects  
+
+### 💬 Community
+Join my dev space → [discord.gg/NfsYnZV2](https://discord.gg/NfsYnZV2)
